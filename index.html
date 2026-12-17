@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Aspire-Lakewood Holdings, Inc. (Nasdaq: ASBP) | Investor Relations Concept</title>
+<meta name="description" content="An independent design concept for the Aspire-Lakewood (Nasdaq: ASBP) investor relations page. Not affiliated with Aspire-Lakewood Holdings, Inc.; the official IR site is https://ir.aspirelakewoodholdings.com/.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@300;500;600;700&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+/* mc:tokens */
+:root{
+  /* palette.mjs --brand "#2a8ecd" --strategy committed; accent = logo blue #2a8ecd, deep = logo black #050708 */
+  --H: 241.8; --Hn: 241.8;
+  --accent:        oklch(0.62 0.130 241.8);
+  --accent-lo:     oklch(0.62 0.130 241.8 / 0.14);
+  --accent-lt:     oklch(0.82 0.095 241.8);
+  --accent-ink:    oklch(0.46 0.108 241.8);
+  --accent-ink-d:  oklch(0.40 0.094 241.8);
+  --ink:           oklch(0.22 0.012 241.8);
+  --deep:          oklch(0.185 0.012 241.8);
+  --deep-2:        oklch(0.145 0.010 241.8);
+  --paper:         oklch(0.99 0.004 241.8);
+  --card:          oklch(0.996 0.002 241.8);
+  --tint:          oklch(0.955 0.020 241.8);
+  --tint-2:        oklch(0.89 0.035 241.8);
+  --text:          oklch(0.31 0.012 241.8);
+  --text-mid:      oklch(0.47 0.014 241.8);
+  --line:          oklch(0.30 0.010 241.8 / 0.16);
+  --line-d:        oklch(0.98 0.010 241.8 / 0.17);
+  --sheet-edge:    oklch(0.40 0.094 241.8 / 0.26);
+  --blind:         oklch(1.00 0.000 0 / 0.5);
+  --blind-k:       oklch(1.00 0.000 0 / 0.85);
+  --sheet-neg:     oklch(0.98 0.010 241.8 / 0.045);
+  --serif:         'Saira Semi Condensed', 'Arial Narrow', sans-serif;
+  --sans:          'IBM Plex Sans', system-ui, sans-serif;
+  --mono:          'Red Hat Mono', ui-monospace, monospace;
+  --wrap: 1140px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* mc:substrate 9576b9be1505 */
+/* mediaconsole substrate: inlined by scripts/scaffold.mjs, identical on every page. Never edit or retype it;
+   override in page/layer.css or page/surface.css (both load after it). Band: all. Hue-parametric: colours are
+   tokens or oklch(... var(--Hn)). Integrity: opaque nav, content visible without JS, print and forced-colors safe. */
+:where(:root){--wrap:1140px;--ease:cubic-bezier(0.22, 1, 0.36, 1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;scroll-padding-top:88px}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);font-size:16px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none} img,svg{display:block;max-width:100%} button{font:inherit;cursor:pointer}
+::selection{background:var(--accent-lt);color:var(--deep)}
+:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:2px}
+.sec-dark :focus-visible,.snapshot :focus-visible,footer :focus-visible{outline-color:var(--accent-lt)}
+.wrap{width:min(var(--wrap),100% - 44px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:var(--deep);color:#fff;padding:10px 16px;border-radius:6px;font-size:.85rem;transition:top .2s var(--ease)}
+.skip-link:focus{top:12px}
+.concept-note{background:var(--tint);color:var(--accent-ink-d);font-size:.78rem;text-align:center;padding:8px 16px;position:relative;z-index:101}
+.concept-note a{color:inherit;font-weight:600;text-decoration:underline}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em;color:var(--ink)}
+h1{font-size:clamp(2.35rem,5.3vw,4rem)} h2{font-size:clamp(1.7rem,3.4vw,2.5rem)} h3{font-size:clamp(1.15rem,2vw,1.4rem)}
+p{max-width:68ch}
+.eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);display:inline-flex;align-items:center;gap:9px;margin-bottom:16px}
+.eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.lead{font-size:clamp(1.08rem,1.7vw,1.3rem);line-height:1.55;color:var(--text-mid)}
+/* four house buttons: primary + ghost on light stock, primary-light + ghost-light on dark stock.
+   Text on dark uses --accent-lt, never --accent (D16: --accent may be a mid-L real brand colour; it is a fill). */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:11px 22px;border-radius:8px;font-family:var(--sans);font-size:.82rem;font-weight:600;letter-spacing:.02em;border:1.5px solid transparent;background:transparent;transition:background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}
+.btn:hover{transform:translateY(-1px)} .btn .arw{font-family:var(--mono);transition:transform .2s var(--ease)} .btn:hover .arw{transform:translateX(3px)}
+.btn-primary{background:var(--accent-ink);color:#fff} .btn-primary:hover{background:var(--accent-ink-d)}
+.btn-ghost{border-color:var(--tint-2);color:var(--accent-ink)} .btn-ghost:hover{background:var(--tint);border-color:var(--accent-ink)}
+.btn-primary-light{background:var(--accent-lt);color:var(--deep)} .btn-primary-light:hover{background:var(--tint)}
+.btn-ghost-light{border-color:oklch(0.98 0.01 var(--Hn)/.4);color:#fff} .btn-ghost-light:hover{background:oklch(0.98 0.01 var(--Hn)/.1)}
+/* nav: opaque by rule (no translucency, no blur); markup is emitted by scaffold.mjs from page.json */
+.site-nav{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);transition:box-shadow .3s var(--ease)}
+.site-nav.scrolled{box-shadow:0 6px 24px oklch(0.3 0.02 var(--Hn)/.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.nav-brand{display:flex;align-items:center;gap:12px;min-height:44px;min-width:0}
+.nav-logo{display:flex;align-items:center;flex:none}
+.nav-logo img{height:26px;width:auto}
+.nav-name{font-family:var(--serif);font-size:1.2rem;line-height:1.1;color:var(--ink)}
+.nav-tick{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:var(--text-mid);border:1px solid var(--line);border-radius:5px;padding:4px 8px}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a:not(.btn){font-size:.86rem;font-weight:500;color:var(--text-mid);transition:color .2s var(--ease)}
+.nav-links a:not(.btn):hover{color:var(--accent-ink)}
+.nav-links a.active{color:var(--ink);text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+.nav-burger{display:none;flex-direction:column;gap:5px;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:none}
+.nav-burger span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* bands: FLAT FILLS, the floor only; page/surface.css must override them (verify FAILs flat pages) */
+main{display:block;overflow-x:clip}   /* a translated reveal or wide motif can never widen the page */
+main>section{padding:clamp(56px,8vw,104px) 0}
+.sec-white{background:var(--paper)} .sec-tint{background:var(--tint)}
+.sec-dark{background:var(--deep);color:oklch(0.9 0.008 var(--Hn))}
+.sec-dark h1,.sec-dark h2,.sec-dark h3{color:#fff} .sec-dark .eyebrow{color:var(--accent-lt)} .sec-dark .eyebrow::before{background:var(--accent)}
+.sec-dark .lead{color:oklch(0.86 0.01 var(--Hn))}
+.sec-head{max-width:660px;margin-bottom:clamp(36px,5vw,56px)} .sec-head p{margin-top:14px}
+/* data sits on its own plate: table.fin cells are transparent, never paint a band behind figures */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table.fin{width:100%;border-collapse:collapse;min-width:540px;font-size:.92rem}
+table.fin caption{text-align:left;font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-mid);padding:14px 20px;border-bottom:1px solid var(--line);background:var(--card)}
+table.fin th,table.fin td{text-align:left;padding:14px 20px;border-bottom:1px solid var(--line)}
+table.fin tbody tr:last-child td{border-bottom:none}
+table.fin td.num{font-family:var(--mono);text-align:right;color:var(--ink);font-weight:500}
+table.fin thead th{font-weight:700;color:var(--ink);background:var(--card)}
+footer{background:var(--deep);color:oklch(0.76 0.008 var(--Hn));padding:56px 0 28px}
+.fls{padding:32px 0 0;font-size:.78rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn));max-width:98ch} .fls b{color:oklch(0.85 0.01 var(--Hn))}
+.fls a{color:inherit;text-decoration:underline} .fls+.fls{padding-top:14px}
+.market-note{padding-top:18px;margin-top:18px;border-top:1px solid var(--line-d);font-size:.72rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn))}
+/* reveal: hidden only once motion.js has set html.js, so no-JS and JS failure show everything.
+   Direction variants set --reveal-from (components/motion-extra.css); stagger with style="--d:.08s". */
+.reveal{transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal:not(.in){opacity:0;transform:var(--reveal-from,translateY(20px))}
+/* motif pause: motion.js toggles .paused on #hero-motif off-screen, in a hidden tab, or via [data-motif-toggle] */
+.paused,.paused::before,.paused::after,.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+@media (max-width:900px){
+  .nav-burger{display:flex}
+  .nav-links{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:2px;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 22px 20px;opacity:0;transform:translateY(-10px);visibility:hidden;pointer-events:none;transition:opacity .28s var(--ease),transform .28s var(--ease),visibility .28s;box-shadow:0 16px 30px oklch(0.3 0.02 var(--Hn)/.08)}
+  .nav-links.open{opacity:1;transform:none;visibility:visible;pointer-events:auto}
+  .nav-links li{width:100%} .nav-links a:not(.btn){display:block;padding:12px 0} .nav-links .btn{margin-top:10px;display:inline-flex}
+}
+@media (max-width:768px){ .footer-links a,.contact-col a{min-height:44px;display:flex;align-items:center} }   /* 44px tap targets; (0,1,1) so layer.css can restyle */
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .reveal{transition:none} .js .reveal:not(.in){opacity:1;transform:none}
+  .btn:hover{transform:none} [class*="motif"]{animation:none!important} [data-motif-toggle]{display:none}
+}
+/* print (D12): decoration off, every reveal shown, dark bands re-inked dark-on-white (backgrounds may not print).
+   A custom dark band must carry .sec-dark so this, its focus ring and its heading colour all apply. */
+@media print{
+  *,*::before,*::after{background-image:none!important;box-shadow:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
+  .site-nav{position:static} .nav-burger,.skip-link,[data-motif-toggle]{display:none!important}
+  .js .reveal:not(.in){opacity:1!important;transform:none!important}
+  .sec-dark,.sec-dark *,.hero,.hero *,.snapshot,.snapshot *,footer,footer *{background-color:transparent!important;color:#111!important;border-color:#bbb!important}
+  .sec-white,.sec-tint,.sec-dark,footer{background-color:#fff!important;border-top:1px solid #bbb}
+  .btn{background:transparent!important;color:#111!important;border-color:#111!important}
+  .table-scroll{overflow:visible;background:#fff!important}
+  main>section{padding:28px 0}
+}
+/* forced colors: the UA repaints every band to Canvas, so bands get a system seam instead */
+@media (forced-colors:active){
+  .sec-white,.sec-tint,.sec-dark,footer{background-image:none;border-top:1px solid CanvasText}
+  .btn{border-color:ButtonText}
+  .nav-burger span{forced-color-adjust:none;background:CanvasText}
+  .table-scroll{border-color:CanvasText}
+}
+/* mc:nav (computed: the listing chip stops fitting beside logo + burger) */
+@media (max-width:436px){.nav-tick{display:none}}
+/* mc:layer */
+/* ===== Aspire-Lakewood visible layer: full-bleed-split, committed logo blue (#2a8ecd) with logo black (#050708).
+   Saira Semi Condensed display / IBM Plex Sans body (the face of the company's own deck) / Red Hat Mono. ===== */
+h1,h2,h3{font-weight:600;letter-spacing:-.012em}
+h1{font-size:clamp(2.5rem,4.5vw,4.3rem);font-weight:600;line-height:1;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(1.9rem,3vw,2.75rem);line-height:1.06;margin-bottom:20px;max-width:19ch;text-wrap:balance}
+h2.big{font-size:clamp(2.7rem,5.6vw,5.1rem);line-height:.94;letter-spacing:-.025em;max-width:none;margin-bottom:0}
+.half-in p + p,.half-in p + dl,.half-in dl + p,.half-in p + ul,.half-in ul + p{margin-top:16px}
+.small{font-size:.88rem;line-height:1.55;color:var(--text-mid)}
+.body-l{font-size:1.14rem;line-height:1.6;color:var(--text)}
+.nav-inner .logo img,.site-nav .logo img{width:auto}
+
+/* the generated nav button prints a typed arrow; draw the hero button's glyph */
+.site-nav .arw{font-size:0} .site-nav .arw::after{content:'\2192';font-size:.875rem}
+@media (min-width:1000px){#code h2{white-space:nowrap}}
+
+/* ---------- split system ---------- */
+section.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:0;overflow:clip;min-height:min(76vh,680px)}
+.split > .mass{order:2;position:relative;min-width:0;margin:0}
+.split.flip > .mass{order:0}
+.split > .half-in{order:1;min-width:0;display:flex;flex-direction:column;justify-content:center;
+  padding-block:clamp(56px,6.4vw,92px);
+  padding-inline-start:max(22px,calc(100% - 570px));padding-inline-end:clamp(28px,4.5vw,72px)}
+.split.flip > .half-in{order:2;padding-inline-start:clamp(28px,4.5vw,72px);padding-inline-end:max(22px,calc(100% - 570px))}
+.split .half-in > *{max-width:520px}
+.photo{overflow:hidden}
+section.split.short{min-height:480px}
+.short .photo img{object-position:50% 46%}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cap{position:absolute;left:0;bottom:0;max-width:calc(100% - 22px);padding:9px 16px;font:500 .72rem/1.45 var(--mono);color:#fff;background:var(--deep-2)}
+
+/* ---------- blue fields: black type on logo blue, the two colours of the mark ---------- */
+.field{background-color:var(--accent);color:var(--deep-2)}
+.field .fn a{color:var(--deep-2);text-decoration:underline;text-underline-offset:2px}
+.field h3{color:var(--deep-2)}
+
+/* ---------- hero ---------- */
+.hero{min-height:min(calc(100svh - 110px),820px)}
+.hero-field{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(18px,2.2vw,30px);padding:clamp(40px,5vw,72px) clamp(22px,4.5vw,72px)}
+.say{font:300 clamp(2.05rem,4.1vw,4rem)/1 var(--serif);letter-spacing:-.015em;color:var(--deep-2)}
+.say b{display:block;font-weight:700}
+/* the car runs off the outer edge of the field: cabin first, tail cropped */
+.hero-field .car{display:block;width:calc(100% + 2 * clamp(22px,4.5vw,72px) - 14px);max-width:none;height:auto;margin-left:calc(-1 * clamp(22px,4.5vw,72px) + 14px)}
+.pt-states{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pt-states li{border-top:4px solid var(--deep-2);padding-top:8px;font:500 .86rem/1.3 var(--sans);color:var(--deep-2)}
+.legend{list-style:none;counter-reset:l;display:grid;grid-template-columns:repeat(3,1fr);gap:8px 10px}
+.legend li{counter-increment:l;font-size:.95rem;font-weight:500;color:var(--deep-2)}
+.legend li::before{content:counter(l);display:inline-grid;place-items:center;width:21px;height:21px;margin-right:7px;border-radius:50%;background:var(--deep-2);color:#fff;font:500 .74rem/1 var(--mono)}
+.field-cap{font-size:.82rem;line-height:1.5;color:var(--deep-2)}
+.hero .lead{margin-top:22px}
+.proof{display:grid;grid-template-columns:1fr 1fr;margin:30px 0 32px;border-top:1px solid var(--line)}
+.proof > div{padding:14px 18px 14px 0;border-bottom:1px solid var(--line)}
+.proof > div:nth-child(even){padding-left:18px;border-left:1px solid var(--line)}
+.proof dt{font:600 1.75rem/1.05 var(--serif);color:var(--ink);letter-spacing:-.015em}
+.proof dd{font-size:.88rem;line-height:1.45;color:var(--text-mid);margin-top:5px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+/* the powertrain is the layer that changes; base state (no animation) is the hybrid, already complete */
+.motif-pt{opacity:0} .motif-pt.motif-hyb{opacity:1}
+.motif-tab{opacity:.74} .motif-tab.motif-hyb{opacity:1}
+.motif-pt{animation:motif-swap 12s linear infinite} .motif-tab{animation:motif-tab 12s linear infinite}
+.motif-hyb{animation-delay:-12s} .motif-bev{animation-delay:-8s} .motif-ice{animation-delay:-4s}
+@keyframes motif-swap{0%,29%{opacity:1}34%,95%{opacity:0}100%{opacity:1}}
+@keyframes motif-tab{0%,29%{opacity:1}34%,95%{opacity:.74}100%{opacity:1}}
+.motif-wheel{transform-box:fill-box;transform-origin:50% 50%;animation:motif-roll 3.2s linear infinite}
+@keyframes motif-roll{to{transform:rotate(-360deg)}}
+.motif-pulse{stroke-dasharray:16 320;animation:motif-run 2.6s linear infinite}
+@keyframes motif-run{from{stroke-dashoffset:336}to{stroke-dashoffset:0}}
+#hero-motif.paused [class*="motif"]{animation-play-state:paused}
+
+/* ---------- products ---------- */
+.code-duo{grid-template-columns:minmax(0,7fr) minmax(0,6fr)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(28px,4.5vw,72px);align-items:center}
+.duo-copy > p + p{margin-top:14px}
+.shelf{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:clamp(32px,4vw,52px);background-color:#fff;border-bottom:6px solid var(--accent)}
+.shelf li{display:flex;flex-direction:column;align-items:center;gap:14px;padding:26px 10px 20px;text-align:center}
+.shelf li + li{border-left:1px solid var(--tint-2)}
+.shelf img{width:134px;height:auto;max-width:100%;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.shelf li:hover img{transform:translateY(-6px)}
+.shelf span{font:500 1.06rem/1.2 var(--serif);color:var(--ink)}
+
+/* ---------- cables to code ---------- */
+#code{padding-top:clamp(28px,3vw,44px);overflow:clip}
+.strand{display:block;width:100%;height:clamp(150px,19vw,290px);max-width:none;margin-bottom:clamp(24px,3vw,44px)}
+.signal{stroke-dasharray:46 954;stroke-dashoffset:-954;transition:stroke-dashoffset 2.8s cubic-bezier(.3,.1,.2,1) .2s}
+html.js #code:not(:has(.reveal.in)) .signal{stroke-dashoffset:46}
+#code p{color:oklch(0.88 0.012 241.8)}
+#code .body-l{color:#fff}
+.ledger{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(34px,4vw,56px);border-top:1px solid var(--line-d)}
+.ledger > div{padding:20px 18px 0 0}
+.ledger > div + div{padding-left:22px;border-left:1px solid var(--line-d)}
+.ledger dt{font:600 clamp(2.6rem,5vw,4.6rem)/1 var(--serif);letter-spacing:-.02em;color:#fff}
+.ledger dd{margin-top:8px;font-size:.95rem;color:oklch(0.84 0.015 241.8)}
+
+/* ---------- footprint ---------- */
+.rev-field,.inv-field{display:flex;align-items:center;padding:clamp(56px,6.4vw,92px) clamp(28px,4.5vw,72px)}
+.split.flip > .rev-field{padding-inline-start:max(22px,calc(100% - 570px))}
+.rev-in{width:100%}
+.rev-k{font-size:1.05rem;font-weight:500}
+.rev-big{font:600 clamp(4.6rem,10.6vw,9.4rem)/.86 var(--serif);letter-spacing:-.045em;margin:12px 0 34px -.04em}
+.bars{display:grid;gap:16px}
+.bar-row{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-weight:500}
+.bar-v{font:500 1rem var(--mono)}
+.bar-t{grid-column:1/-1;height:18px;background-color:oklch(1 0 0 / .22)}
+.bar{display:block;height:100%;background-color:var(--deep-2)}
+.places{border-top:1px solid var(--line)}
+.places > div{display:grid;grid-template-columns:8.4rem minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.places dt{font:600 1.12rem/1.35 var(--serif);color:var(--ink)}
+.places dd{color:var(--text)}
+
+/* ---------- results ---------- */
+.res-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4.5vw,72px);align-items:center}
+.res-copy p + p{margin-top:16px}
+.res-data .small{margin-top:12px}
+#results .table-scroll{border-radius:0;border-top:6px solid var(--accent)}
+#results table.fin th,#results table.fin td{padding:15px 14px}
+#results table.fin tbody th{font-weight:500;color:var(--ink);border-bottom:1px solid var(--line)}
+#results table.fin tbody tr:last-child th{border-bottom:none}
+#results table.fin .num{text-align:right;white-space:nowrap}
+#results table.fin td:nth-child(2){font-weight:500;color:var(--accent-ink)}
+.more{margin-top:18px;border-top:1px solid var(--tint-2)}
+.more summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:600;color:var(--accent-ink);list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:'+';font:500 1.3rem/1 var(--mono)} .more[open] summary::after{content:'\2212'}
+
+/* ---------- leadership ---------- */
+.night{background-color:var(--deep);color:#fff;display:flex;align-items:center;padding:clamp(56px,6.4vw,92px) clamp(28px,4.5vw,72px)}
+.split:not(.flip) > .night,.split:not(.flip) > .inv-field{padding-inline-end:max(22px,calc(100% - 570px))}
+.night-in{width:100%}
+.night h3{font:500 1.1rem/1.3 var(--sans);letter-spacing:0;color:var(--accent-lt);margin-bottom:10px}
+.prio{list-style:none}
+.prio li{font:500 clamp(1.7rem,2.9vw,2.5rem)/1.08 var(--serif);letter-spacing:-.015em;padding:22px 0;border-bottom:1px solid var(--line-d)}
+.night-src{margin-top:18px;font-size:.88rem;line-height:1.5;color:oklch(0.82 0.015 241.8)}
+.night .fn a{color:var(--accent-lt)}
+.people{list-style:none;border-top:1px solid var(--line)}
+.people li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.people img,.mono{width:72px;height:72px;border-radius:50%}
+.mono{display:grid;place-items:center;background-color:var(--accent);color:var(--deep-2);font:600 1.4rem/1 var(--serif)}
+.people h3{font-size:1.2rem;line-height:1.2}
+.people p{font-size:.9rem;line-height:1.4;color:var(--text-mid);margin-top:2px}
+
+/* ---------- investors ---------- */
+.inv-in{width:100%;max-width:440px}
+.inv-in h3{font:600 clamp(3rem,5.6vw,5.1rem)/.92 var(--serif);letter-spacing:-.03em;margin-bottom:26px}
+.inv-ctas{display:grid;gap:10px}
+.inv-ctas .btn{justify-content:space-between}
+.btn-ink{background:var(--deep-2);color:#fff} .btn-ink:hover{background:var(--deep)}
+.btn-line{background:transparent;color:var(--deep-2);border:1.5px solid var(--deep-2)} .btn-line:hover{background:oklch(1 0 0 / .2)}
+.ir-contact{font-style:normal;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 18px;align-items:baseline;margin-top:28px;padding-top:16px;border-top:1.5px solid var(--deep-2);font-size:.93rem}
+.ir-k{grid-column:1/-1;font-weight:600}
+.ir-contact a{display:inline-flex;align-items:center;min-height:32px;margin-right:12px;color:var(--deep-2);text-decoration:underline;text-underline-offset:3px}
+.news-h{font-size:1.2rem;margin:26px 0 10px}
+.news{list-style:none;border-top:1px solid var(--line)}
+.news li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.news time{font:500 .78rem/1.8 var(--mono);color:var(--text-mid)}
+.news a,.tlink{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.news a:hover,.tlink:hover{color:var(--accent-ink)}
+
+/* ---------- footnotes + footer ---------- */
+.fn{font-size:.64em;line-height:0;margin-left:1px}
+.fn a{color:var(--accent-ink);font-family:var(--mono);font-weight:500;padding:0 1px}
+.fn.sep::before{content:',';margin-right:1px}
+.sec-dark .fn a,footer .fn a{color:var(--accent-lt)}
+.foot-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-bottom:30px}
+.foot-logo{width:277px;height:auto}
+.footer-links{display:flex;flex-wrap:wrap;gap:4px 22px}
+.footer-links a{color:#fff;font-size:.9rem;text-decoration:underline;text-decoration-color:oklch(1 0 0 / .3);text-underline-offset:4px}
+.sources-wrap{padding-top:22px;border-top:1px solid var(--line-d)}
+.sources-h{font:600 1.1rem var(--serif);color:#fff;margin-bottom:10px}
+.sources{padding-left:1.6em;font-size:.82rem;line-height:1.6;color:oklch(0.82 0.015 241.8);columns:2;column-gap:56px}
+.sources li{margin-bottom:8px;break-inside:avoid;scroll-margin-top:100px}
+.sources a{color:#fff;text-decoration:underline;text-decoration-color:oklch(1 0 0 / .3)}
+.sources li:target{outline:2px solid var(--accent-lt);outline-offset:4px}
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  section.split{grid-template-columns:minmax(0,1fr);min-height:0}
+  .split > .half-in,.split.flip > .half-in{padding:52px 22px}
+  .split > .mass,.split.flip > .mass{order:2}
+  .split > .half-in,.split.flip > .half-in{order:1}
+  .split .half-in > *{max-width:none}
+  .photo{aspect-ratio:1/1}
+  .hero-field{padding:40px 22px}
+  .rev-field,.split.flip > .rev-field,.split:not(.flip) > .night,.split:not(.flip) > .inv-field{padding:52px 22px}
+  .duo,.code-duo,.res-grid{grid-template-columns:minmax(0,1fr);row-gap:24px}
+  .shelf{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .shelf li:nth-child(4){border-left:none}
+  .shelf li:nth-child(n+4){border-top:1px solid var(--tint-2)}
+  .ledger{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ledger > div:nth-child(3){padding-left:0;border-left:none}
+  .ledger > div:nth-child(n+3){margin-top:20px;border-top:1px solid var(--line-d)}
+  .sources{columns:1}
+}
+@media (max-width:520px){
+  .shelf{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shelf li:nth-child(4){border-left:1px solid var(--tint-2)}
+  .shelf li:nth-child(odd){border-left:none}
+  .shelf li:nth-child(n+3){border-top:1px solid var(--tint-2)}
+  #results .res-data > .table-scroll table.fin{min-width:0;font-size:.8rem}
+  #results .res-data > .table-scroll table.fin th,#results .res-data > .table-scroll table.fin td{padding:13px 6px}
+  #results .res-data > .table-scroll table.fin caption{padding:12px 6px}
+  .proof dt{font-size:1.5rem}
+  .proof > div{padding-right:10px} .proof > div:nth-child(even){padding-left:14px}
+  .cta-row .btn{width:100%;justify-content:space-between}
+  .news li,.places > div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .ir-contact{grid-template-columns:minmax(0,1fr)}
+  .ir-contact a{min-height:44px}
+  .foot-logo{width:230px}
+}
+/* mc:surface */
+/* ===== surface system: CABLE LAY. A control cable is wound at a lay angle, so every stock carries the same 62deg lay,
+   printed dark on white, blind white on tint, negative on black, and pressed into the blue fields. ===== */
+.sec-white{background-color:var(--paper);background-image:
+  linear-gradient(to bottom,var(--tint) 0,oklch(0.99 0.004 241.8 / 0) 220px),
+  repeating-linear-gradient(62deg,transparent 0 13px,oklch(0.30 0.03 241.8 / .022) 13px 14px)}
+.sec-tint{background-color:var(--tint);background-image:
+  linear-gradient(to bottom,oklch(1 0 0 / .55),oklch(1 0 0 / 0) 260px),
+  repeating-linear-gradient(62deg,transparent 0 13px,var(--blind) 13px 14px)}
+.sec-dark{background-color:var(--deep);background-image:
+  radial-gradient(90% 60% at 78% 0,oklch(0.34 0.07 241.8 / .5),transparent 70%),
+  repeating-linear-gradient(62deg,transparent 0 13px,var(--sheet-neg) 13px 14px)}
+.night{background-image:
+  radial-gradient(90% 70% at 100% 100%,oklch(0.34 0.07 241.8 / .5),transparent 70%),
+  repeating-linear-gradient(62deg,transparent 0 13px,var(--sheet-neg) 13px 14px)}
+.field{background-image:
+  linear-gradient(to bottom,oklch(0.70 0.115 241.8 / .55),oklch(0.62 0.130 241.8 / 0) 60%),
+  repeating-linear-gradient(62deg,transparent 0 13px,oklch(1 0 0 / .06) 13px 14px)}
+.hero-field{background-image:
+  linear-gradient(to bottom,oklch(0.70 0.115 241.8 / .5),oklch(0.62 0.130 241.8 / 0) 42%),
+  repeating-linear-gradient(62deg,transparent 0 13px,oklch(1 0 0 / .06) 13px 14px)}
+.table-scroll{background:var(--card)}
+@media print{.sec-white,.sec-tint,.sec-dark,.night,.field{background-image:none}}
+@media (forced-colors:active){.field,.night{forced-color-adjust:auto}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="concept-note">Independent design concept. Not affiliated with Aspire-Lakewood Holdings, Inc. Official investor relations: <a href="https://ir.aspirelakewoodholdings.com/" target="_blank" rel="noopener">ir.aspirelakewoodholdings.com</a></div>
+
+<header class="site-nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="#hero"><span class="nav-logo"><img src="img/logo.png" alt="Aspire-Lakewood Holdings" width="1189" height="160"></span><span class="nav-tick">Nasdaq: ASBP</span></a>
+    <nav aria-label="Primary">
+      <button class="nav-burger" id="nav-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#parts">Products</a></li>
+        <li><a href="#code">Technology</a></li>
+        <li><a href="#footprint">Footprint</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#investors">Investors</a></li>
+        <li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001847345&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings</a></li>
+        <li><a class="btn btn-primary" href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226039135/ex99-1.htm" target="_blank" rel="noopener">Presentation <span class="arw" aria-hidden="true">-&gt;</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section id="hero" class="split hero sec-white" aria-labelledby="hero-h">
+  <div class="mass field hero-field" id="hero-motif">
+    <p class="say">The powertrain changes. <b>The driver does not.</b></p>
+    <svg class="car" viewBox="22 48 532 240" aria-hidden="true" focusable="false">
+      <path d="M0 283 H640" stroke="#0a0d10" stroke-width="3"/>
+      <path d="M84 238 L52 236 Q36 232 34 208 Q32 174 54 161 Q112 134 214 122 Q262 80 318 64 Q390 51 452 65 Q520 83 566 118 L600 127 Q612 150 610 190 L606 224 Q602 237 588 238 L556 238 A51 51 0 0 0 454 238 L186 238 A51 51 0 0 0 84 238 Z" fill="#ffffff" fill-opacity=".16" stroke="#0a0d10" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M230 121 Q272 86 322 75 L374 71 V121 Z M388 71 Q444 69 482 85 Q516 100 538 119 L388 121 Z" fill="#ffffff" fill-opacity=".3" stroke="#0a0d10" stroke-width="2"/>
+      <path d="M381 122 V236 M454 188 Q478 160 486 122 M40 182 L66 176 L72 162 M606 160 L584 158 L580 136" fill="none" stroke="#0a0d10" stroke-width="2" stroke-opacity=".6"/>
+      <path d="M358 104 Q346 98 342 108 L332 176 Q330 186 318 186 L270 190 Q262 198 272 202 L330 202 Q346 202 350 188 L364 116 Q365 108 358 104 Z" fill="#0a0d10" fill-opacity=".2"/>
+      <path d="M248 146 L272 130 M264 110 L284 149" fill="none" stroke="#0a0d10" stroke-width="5" stroke-linecap="round"/>
+      <g class="motif-pt motif-ice" fill="#0a0d10" stroke="#0a0d10">
+        <path d="M92 158 H162 V190 H92 Z" fill-opacity=".85" stroke="none"/><path d="M98 158 V148 H110 V158 M116 158 V148 H128 V158 M134 158 V148 H146 V158" fill="none" stroke-width="4"/>
+        <circle cx="82" cy="176" r="11" fill="none" stroke-width="4"/><path d="M162 178 L182 184 V196" fill="none" stroke-width="5"/>
+        <path d="M182 226 H420 M452 226 H470" fill="none" stroke-width="5"/><rect x="420" y="216" width="34" height="16" rx="7" stroke="none"/><rect x="392" y="180" width="66" height="26" rx="7" fill="none" stroke-width="4"/>
+      </g>
+      <g class="motif-pt motif-hyb" fill="#0a0d10" stroke="#0a0d10">
+        <path d="M92 162 H136 V190 H92 Z" fill-opacity=".85" stroke="none"/><path d="M98 162 V152 H110 V162 M118 162 V152 H130 V162" fill="none" stroke-width="4"/>
+        <circle cx="160" cy="174" r="17" fill="none" stroke-width="5"/><circle cx="160" cy="174" r="7" stroke="none"/>
+        <path d="M177 180 L196 226 H392" fill="none" stroke-width="3"/><rect x="392" y="212" width="62" height="20" rx="3" fill="none" stroke-width="3"/><g stroke="none"><rect x="397.5" y="216" width="7.8" height="12" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="408.3" y="216" width="7.8" height="12" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="419.1" y="216" width="7.8" height="12" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="429.9" y="216" width="7.8" height="12" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="440.7" y="216" width="7.8" height="12" rx="1.5" fill="#0a0d10" fill-opacity=".8"/></g><rect x="400" y="178" width="46" height="22" rx="6" fill="none" stroke-width="4"/>
+      </g>
+      <g class="motif-pt motif-bev" fill="#0a0d10" stroke="#0a0d10">
+        <circle cx="150" cy="176" r="17" fill="none" stroke-width="5"/><circle cx="150" cy="176" r="7" stroke="none"/><rect x="88" y="158" width="36" height="26" rx="3" fill-opacity=".85" stroke="none"/><path d="M124 170 H133" fill="none" stroke-width="3"/>
+        <path d="M167 182 L194 222 H200" fill="none" stroke-width="3"/><rect x="200" y="208" width="246" height="26" rx="4" fill="none" stroke-width="3"/><g stroke="none"><rect x="205.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="222.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="239.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="256.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="273.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="290.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="307.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="324.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="341.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="358.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="375.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="392.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="409.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/><rect x="426.5" y="212" width="14.0" height="18" rx="1.5" fill="#0a0d10" fill-opacity=".8"/></g>
+        <path d="M440 208 V200" fill="none" stroke-width="3"/><circle cx="440" cy="186" r="13" fill="none" stroke-width="5"/>
+      </g>
+      <circle cx="135" cy="240" r="42" fill="#0a0d10"/><circle cx="135" cy="240" r="29" fill="#2a8ecd"/><g class="motif-wheel" stroke="#0a0d10" stroke-width="5" stroke-linecap="round"><path d="M135 240 L135.0 215.0"/><path d="M135 240 L158.8 232.3"/><path d="M135 240 L149.7 260.2"/><path d="M135 240 L120.3 260.2"/><path d="M135 240 L111.2 232.3"/></g><circle cx="135" cy="240" r="6" fill="#0a0d10"/>
+      <circle cx="505" cy="240" r="42" fill="#0a0d10"/><circle cx="505" cy="240" r="29" fill="#2a8ecd"/><g class="motif-wheel" stroke="#0a0d10" stroke-width="5" stroke-linecap="round"><path d="M505 240 L505.0 215.0"/><path d="M505 240 L528.8 232.3"/><path d="M505 240 L519.7 260.2"/><path d="M505 240 L490.3 260.2"/><path d="M505 240 L481.2 232.3"/></g><circle cx="505" cy="240" r="6" fill="#0a0d10"/>
+      <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M200 186 C212 216 252 224 288 202 M306 202 C350 222 430 216 462 206 Q486 202 496 222" stroke-width="4.5"/>
+        <path class="motif-pulse" d="M496 222 Q486 202 462 206 C430 216 350 222 306 202 L288 202 C252 224 212 216 200 186" stroke="#0a0d10" stroke-width="4.5"/>
+        <path d="M236 154 Q240 178 222 196 M250 154 Q256 180 246 200" stroke-width="5"/><path d="M214 191 L227 203 M237 196 L251 206" stroke-width="9"/><path d="M230 153 H256" stroke-width="8"/>
+        <path d="M298 194 L291 148" stroke-width="7"/>
+        <path d="M479 226 A29.5 29.5 0 0 1 531 226" stroke-width="9"/>
+      </g>
+      <g fill="#ffffff"><circle cx="290" cy="141" r="10"/><path d="M281 188 H316 L321 206 H276 Z"/><rect x="174" y="172" width="30" height="20" rx="4"/></g>
+      <g font-family="Red Hat Mono, monospace" font-weight="500" font-size="19" fill="#ffffff"><g><circle cx="322" cy="138" r="14" fill="#0a0d10" stroke="#ffffff" stroke-width="2"/><text x="322" y="144.5" text-anchor="middle">1</text></g><g><circle cx="228" cy="134" r="14" fill="#0a0d10" stroke="#ffffff" stroke-width="2"/><text x="228" y="140.5" text-anchor="middle">2</text></g><g><circle cx="526" cy="184" r="14" fill="#0a0d10" stroke="#ffffff" stroke-width="2"/><text x="526" y="190.5" text-anchor="middle">3</text></g><g><circle cx="376" cy="214" r="14" fill="#0a0d10" stroke="#ffffff" stroke-width="2"/><text x="376" y="220.5" text-anchor="middle">4</text></g><g><circle cx="188" cy="150" r="14" fill="#0a0d10" stroke="#ffffff" stroke-width="2"/><text x="188" y="156.5" text-anchor="middle">5</text></g></g>
+    </svg>
+    <ol class="pt-states" aria-hidden="true"><li class="motif-tab motif-ice">Combustion</li><li class="motif-tab motif-hyb">Hybrid</li><li class="motif-tab motif-bev">Battery electric</li></ol>
+    <ol class="legend" aria-label="Dura parts in the drawing">
+      <li>Shifter</li><li>Pedals</li><li>Park brake</li><li>Control cables</li><li>Actuator</li>
+    </ol>
+    <p class="field-cap">Schematic, not to scale. In white: the kinds of parts Dura makes.<sup class="fn"><a href="#fn-3" id="fr-3">3</a></sup></p>
+  </div>
+  <div class="half-in">
+    <p class="eyebrow">Nasdaq: ASBP &middot; Automotive driver control systems</p>
+    <h1 id="hero-h">The parts of the vehicle the driver actually touches and uses</h1>
+    <p class="lead">Aspire-Lakewood is the parent of Dura Control Systems, a global designer and manufacturer of shifters, pedals, actuators and control cables for gas, hybrid and electric vehicles.<sup class="fn"><a href="#fn-1" id="fr-1">1</a></sup></p>
+    <dl class="proof">
+      <div><dt>$208.9M</dt><dd>Dura audited revenue, fiscal 2025, before the August 2026 acquisition<sup class="fn"><a href="#fn-2" id="fr-2">2</a></sup></dd></div>
+      <div><dt>28 years</dt><dd>average relationship with its ten largest customers<sup class="fn"><a href="#fn-1">1</a></sup></dd></div>
+      <div><dt>310+</dt><dd>patents held; parts supplied to 250 vehicle models<sup class="fn"><a href="#fn-1">1</a></sup></dd></div>
+      <div><dt>11 plants</dt><dd>in nine countries, with two engineering centers<sup class="fn"><a href="#fn-4" id="fr-4">4</a></sup></dd></div>
+    </dl>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226039135/ex99-1.htm" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">&rarr;</span></a>
+      <a class="btn btn-ghost" href="https://ir.aspirelakewoodholdings.com/news-release/?storyId=6410505502245027&amp;utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=aspire-lakewood-ir-2026-12&amp;utm_content=hero" target="_blank" rel="noopener">Explore Quarterly Results</a>
+    </div>
+  </div>
+</section>
+
+<section id="parts" class="sec-tint" aria-labelledby="parts-h">
+  <div class="wrap">
+    <div class="duo">
+      <div><p class="eyebrow">Products</p><h2 id="parts-h" class="big">Shift. Brake. Park.</h2></div>
+      <div class="duo-copy">
+        <p class="body-l reveal">Combustion, hybrid or battery electric, the driver still shifts, brakes and parks. Dura's product families work with all three powertrains, and hybrid is its highest-content configuration.<sup class="fn"><a href="#fn-3">3</a></sup></p>
+        <p class="reveal">Four families sit on the vehicle: HMI and actuation, safety, cable control and shift systems. The fifth, industrial cables and HMI, takes the same technology to off-highway and industrial customers.<sup class="fn"><a href="#fn-3">3</a></sup></p>
+      </div>
+    </div>
+    <ul class="shelf reveal">
+      <li><img src="img/part-shifter.png" alt="Dura electronic shifter" width="134" height="132" loading="lazy"><span>Electronic shifter</span></li><li><img src="img/part-joystick.png" alt="Dura joystick shifter" width="134" height="132" loading="lazy"><span>Joystick shifter</span></li><li><img src="img/part-actuator.png" alt="Dura shift-by-wire actuator" width="134" height="132" loading="lazy"><span>Shift-by-wire actuator</span></li><li><img src="img/part-pedals.png" alt="Dura pedal assembly" width="134" height="132" loading="lazy"><span>Pedal assembly</span></li><li><img src="img/part-parkbrake.png" alt="Dura park brake mechanism" width="134" height="132" loading="lazy"><span>Park brake mechanism</span></li><li><img src="img/part-cable.png" alt="Dura control cables" width="134" height="132" loading="lazy"><span>Control cables</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="code" class="sec-dark" aria-labelledby="code-h">
+  <svg class="strand" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 150.0 L10 157.5 L20 164.4 L30 170.1 L40 174.0 L50 175.9 L60 175.5 L70 173.0 L80 168.4 L90 162.3 L100 155.2 L110 147.6 L120 140.2 L130 133.6 L140 128.5 L150 125.2 L160 124.0 L170 125.1 L180 128.3 L190 133.4 L200 139.9 L210 147.2 L220 154.8 L230 162.0 L240 168.2 L250 172.8 L260 175.4 L270 175.9 L280 174.1 L290 170.3 L300 164.7 L310 157.9 L320 150.3 L330 142.8 L340 135.9 L350 130.1 L360 126.1 L370 124.2 L380 124.4 L390 126.9 L400 131.3 L410 137.4 L420 144.5 L430 152.1 L440 159.5 L450 166.1 L460 171.3 L470 174.7 L480 176.0 L490 175.0 L500 171.9 L510 166.9 L520 160.5 L530 153.1 L540 145.5 L550 138.3 L560 132.0 L570 127.2 L580 124.0 L590 122.6 L600 123.1 L610 125.2 L620 128.5 L630 132.2 L640 135.8 L650 138.6 L660 140.0 L670 139.9 L680 137.9 L690 134.2 L700 129.0 L710 122.6 L720 115.6 L730 108.4 L740 101.5 L750 95.2 L760 89.8 L770 85.4 L780 82.0 L790 79.4 L800 77.4 L810 75.9 L820 74.7 L830 73.7 L840 72.9 L850 72.2 L860 72.0 L870 72.0 L880 72.0 L890 72.0 L900 72.0 H1010 L1050 34 H1240 L1280 72 H1600" stroke="#ffffff" stroke-width="13"/><path d="M0 172.5 L10 167.8 L20 161.5 L30 154.3 L40 146.6 L50 139.3 L60 132.9 L70 128.0 L80 124.9 L90 124.0 L100 125.3 L110 128.8 L120 134.1 L130 140.7 L140 148.2 L150 155.7 L160 162.9 L170 168.9 L180 173.2 L190 175.6 L200 175.8 L210 173.8 L220 169.7 L230 163.9 L240 157.0 L250 149.4 L260 141.9 L270 135.1 L280 129.6 L290 125.8 L300 124.1 L310 124.6 L320 127.3 L330 132.0 L340 138.2 L350 145.4 L360 153.0 L370 160.4 L380 166.8 L390 171.9 L400 175.0 L410 176.0 L420 174.8 L430 171.4 L440 166.2 L450 159.6 L460 152.2 L470 144.6 L480 137.4 L490 131.4 L500 126.9 L510 124.4 L520 124.2 L530 126.1 L540 130.1 L550 135.8 L560 142.7 L570 150.2 L580 157.7 L590 164.2 L600 169.3 L610 172.3 L620 173.2 L630 172.0 L640 168.8 L650 164.3 L660 159.0 L670 153.4 L680 148.3 L690 144.0 L700 140.9 L710 139.2 L720 138.8 L730 139.6 L740 141.2 L750 143.4 L760 145.7 L770 147.9 L780 149.6 L790 150.7 L800 151.3 L810 151.4 L820 151.1 L830 150.7 L840 150.3 L850 150.1 L860 150.0 L870 150.0 L880 150.0 L890 150.0 L900 150.0 H1120 L1150 120 H1330 L1360 150 H1600" stroke="#2a8ecd" stroke-width="13"/><path d="M0 127.5 L10 124.7 L20 124.1 L30 125.7 L40 129.3 L50 134.8 L60 141.6 L70 149.1 L80 156.6 L90 163.6 L100 169.5 L110 173.6 L120 175.8 L130 175.7 L140 173.4 L150 169.1 L160 163.1 L170 156.1 L180 148.5 L190 141.0 L200 134.3 L210 129.0 L220 125.5 L230 124.0 L240 124.8 L250 127.8 L260 132.7 L270 139.0 L280 146.3 L290 153.9 L300 161.2 L310 167.5 L320 172.3 L330 175.2 L340 176.0 L350 174.5 L360 170.9 L370 165.5 L380 158.7 L390 151.3 L400 143.7 L410 136.6 L420 130.7 L430 126.5 L440 124.3 L450 124.3 L460 126.5 L470 130.7 L480 136.6 L490 143.6 L500 151.2 L510 158.7 L520 165.4 L530 170.8 L540 174.4 L550 176.0 L560 175.3 L570 172.6 L580 168.4 L590 163.2 L600 157.6 L610 152.4 L620 148.3 L630 145.9 L640 145.4 L650 147.1 L660 151.0 L670 156.7 L680 163.8 L690 171.8 L700 180.1 L710 188.2 L720 195.6 L730 202.0 L740 207.2 L750 211.3 L760 214.4 L770 216.7 L780 218.5 L790 219.9 L800 221.3 L810 222.7 L820 224.2 L830 225.6 L840 226.8 L850 227.7 L860 228.0 L870 228.0 L880 228.0 L890 228.0 L900 228.0 H1010 L1050 266 H1240 L1280 228 H1600" stroke="#aab4bc" stroke-width="13"/>
+      <path class="signal" pathLength="1000" d="M0 172.5 L10 167.8 L20 161.5 L30 154.3 L40 146.6 L50 139.3 L60 132.9 L70 128.0 L80 124.9 L90 124.0 L100 125.3 L110 128.8 L120 134.1 L130 140.7 L140 148.2 L150 155.7 L160 162.9 L170 168.9 L180 173.2 L190 175.6 L200 175.8 L210 173.8 L220 169.7 L230 163.9 L240 157.0 L250 149.4 L260 141.9 L270 135.1 L280 129.6 L290 125.8 L300 124.1 L310 124.6 L320 127.3 L330 132.0 L340 138.2 L350 145.4 L360 153.0 L370 160.4 L380 166.8 L390 171.9 L400 175.0 L410 176.0 L420 174.8 L430 171.4 L440 166.2 L450 159.6 L460 152.2 L470 144.6 L480 137.4 L490 131.4 L500 126.9 L510 124.4 L520 124.2 L530 126.1 L540 130.1 L550 135.8 L560 142.7 L570 150.2 L580 157.7 L590 164.2 L600 169.3 L610 172.3 L620 173.2 L630 172.0 L640 168.8 L650 164.3 L660 159.0 L670 153.4 L680 148.3 L690 144.0 L700 140.9 L710 139.2 L720 138.8 L730 139.6 L740 141.2 L750 143.4 L760 145.7 L770 147.9 L780 149.6 L790 150.7 L800 151.3 L810 151.4 L820 151.1 L830 150.7 L840 150.3 L850 150.1 L860 150.0 L870 150.0 L880 150.0 L890 150.0 L900 150.0 H1120 L1150 120 H1330 L1360 150 H1600" stroke="#ffffff" stroke-width="5"/>
+    </g>
+    <circle cx="1145" cy="34" r="9" fill="#0b0e11" stroke="#7cc3ee" stroke-width="4"/><circle cx="1240" cy="120" r="9" fill="#0b0e11" stroke="#7cc3ee" stroke-width="4"/><circle cx="1145" cy="266" r="9" fill="#0b0e11" stroke="#7cc3ee" stroke-width="4"/><circle cx="1440" cy="72" r="9" fill="#0b0e11" stroke="#7cc3ee" stroke-width="4"/><circle cx="1500" cy="150" r="9" fill="#0b0e11" stroke="#7cc3ee" stroke-width="4"/><circle cx="1420" cy="228" r="9" fill="#0b0e11" stroke="#7cc3ee" stroke-width="4"/>
+  </svg>
+  <div class="wrap duo code-duo">
+    <div><p class="eyebrow">Technology</p><h2 id="code-h" class="big">From cables to code</h2></div>
+    <div class="duo-copy">
+      <p class="body-l reveal">In more than a century, Dura has gone from control cables, mechanical park brakes and manual shifters to actuators, electronic shifters, sensors and control units.<sup class="fn"><a href="#fn-3">3</a></sup></p>
+      <p class="reveal">It engineers and manufactures the part, and owns the patents. Each design is qualified into a customer's vehicle program years before production.<sup class="fn"><a href="#fn-3">3</a></sup></p>
+    </div>
+  </div>
+  <div class="wrap"><dl class="ledger reveal">
+    <div><dt>310+</dt><dd>patents held<sup class="fn"><a href="#fn-1">1</a></sup></dd></div>
+    <div><dt>275+</dt><dd>distinct proprietary parts<sup class="fn"><a href="#fn-3">3</a></sup></dd></div>
+    <div><dt>150+</dt><dd>vehicle platforms supplied<sup class="fn"><a href="#fn-1">1</a></sup></dd></div>
+    <div><dt>110+</dt><dd>years of operating history<sup class="fn"><a href="#fn-1">1</a></sup></dd></div>
+  </dl></div>
+</section>
+
+<section id="footprint" class="split flip sec-white" aria-labelledby="footprint-h">
+  <div class="mass field rev-field">
+    <div class="rev-in reveal" data-viz role="img" aria-label="Dura audited fiscal 2025 revenue of $208.9 million by region: Europe $107.8 million, North America $79.0 million, Asia $22.1 million">
+      <p class="rev-k">Dura revenue, fiscal 2025, audited</p>
+      <p class="rev-big">$208.9M</p>
+      <div class="bars" aria-hidden="true">
+        <div class="bar-row"><span class="bar-l">Europe</span><span class="bar-v">$107.8M</span><span class="bar-t"><span class="bar" style="width:100.0%"></span></span></div><div class="bar-row"><span class="bar-l">North America</span><span class="bar-v">$79.0M</span><span class="bar-t"><span class="bar" style="width:73.3%"></span></span></div><div class="bar-row"><span class="bar-l">Asia</span><span class="bar-v">$22.1M</span><span class="bar-t"><span class="bar" style="width:20.5%"></span></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="half-in">
+    <p class="eyebrow">Footprint</p>
+    <h2 id="footprint-h">Built where its customers build their vehicles</h2>
+    <p class="reveal">Dura makes its parts local-for-local,<sup class="fn"><a href="#fn-3">3</a></sup> with more than 1,700 employees supplying more than 50 customers, mainly global vehicle manufacturers and their Tier 1 suppliers.<sup class="fn"><a href="#fn-1">1</a></sup><sup class="fn sep"><a href="#fn-4">4</a></sup> Its ten largest customers accounted for about 66% of 2025 net sales.<sup class="fn"><a href="#fn-4">4</a></sup> Vehicle programs typically run four to five years.<sup class="fn"><a href="#fn-1">1</a></sup></p>
+    <dl class="places reveal">
+      <div><dt>Europe</dt><dd>Germany, France, Portugal, Romania, Czech Republic</dd></div>
+      <div><dt>North America</dt><dd>United States, Mexico</dd></div>
+      <div><dt>Asia</dt><dd>China, India</dd></div>
+    </dl>
+    <p class="small reveal">Fiscal 2025 revenue is shown by customer location, from the audited combined financial statements of the business for the year before it was acquired.<sup class="fn"><a href="#fn-2">2</a></sup></p>
+  </div>
+</section>
+
+<section id="results" class="sec-tint" aria-labelledby="results-h">
+  <div class="wrap res-grid">
+    <div class="res-copy">
+      <p class="eyebrow">Results</p>
+      <h2 id="results-h">The first quarter with Dura: $29.3&nbsp;million in revenue</h2>
+      <p class="reveal">Aspire-Lakewood acquired Dura on August 6, 2026 for $30.7 million in cash, so the third quarter includes about eight weeks of its operations (from September 15 for India).<sup class="fn"><a href="#fn-4">4</a></sup><sup class="fn sep"><a href="#fn-1">1</a></sup> Gross margin was 14.7% of revenue.<sup class="fn"><a href="#fn-1">1</a></sup></p>
+      <p class="reveal">The Driver Systems segment earned $1.6 million in operating income after $1.8 million of depreciation and amortization. Consolidated net income was $4.0 million, including a provisional non-cash bargain purchase gain of $8.5 million and acquisition costs of $3.2 million.<sup class="fn"><a href="#fn-1">1</a></sup></p>
+      <p class="reveal">For the full 2025 fiscal year, Dura's audited gross profit rose to $33.1 million from $18.6 million, and operating income was $13.9 million against an operating loss of $2.2 million in 2024.<sup class="fn"><a href="#fn-2">2</a></sup></p>
+    </div>
+    <div class="res-data">
+      <div class="table-scroll reveal">
+        <table class="fin">
+          <caption>Dura driver control systems, $ millions</caption>
+          <thead><tr><th scope="col">As filed</th><th scope="col" class="num">FY 2025</th><th scope="col" class="num">FY 2024</th><th scope="col" class="num">H1 2026</th><th scope="col" class="num">H1 2025</th></tr></thead>
+          <tbody><tr><th scope="row">Revenue</th><td class="num">$208.9</td><td class="num">$205.4</td><td class="num">$103.8</td><td class="num">$103.3</td></tr><tr><th scope="row">Gross profit</th><td class="num">33.1</td><td class="num">18.6</td><td class="num">11.9</td><td class="num">13.3</td></tr><tr><th scope="row">Operating income (loss)</th><td class="num">13.9</td><td class="num">(2.2)</td><td class="num">1.7</td><td class="num">5.2</td></tr><tr><th scope="row">Net income (loss)</th><td class="num">9.8</td><td class="num">22.8</td><td class="num">(0.7)</td><td class="num">12.2</td></tr></tbody>
+        </table>
+      </div>
+      <p class="small">Combined statements of the business under its previous owner: full years audited,<sup class="fn"><a href="#fn-2">2</a></sup> half years (to June 30) unaudited.<sup class="fn"><a href="#fn-5" id="fr-5">5</a></sup> Net income includes other income of $17.7 million in fiscal 2025 and $31.1 million in fiscal 2024.<sup class="fn"><a href="#fn-2">2</a></sup></p>
+      <details class="more">
+        <summary>Consolidated and pro forma results</summary>
+        <div class="table-scroll"><table class="fin">
+          <caption>Aspire-Lakewood, $ millions, unaudited</caption>
+          <thead><tr><th scope="col">2026 periods to Sep 30</th><th scope="col" class="num">Q3</th><th scope="col" class="num">Nine months</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Revenue</th><td class="num">$29.3</td><td class="num">$29.4</td></tr>
+            <tr><th scope="row">Gross margin</th><td class="num">4.3</td><td class="num">4.3</td></tr>
+            <tr><th scope="row">Loss from operations</th><td class="num">(3.5)</td><td class="num">(7.8)</td></tr>
+            <tr><th scope="row">Net income (loss)</th><td class="num">4.0</td><td class="num">(0.5)</td></tr>
+          </tbody>
+        </table></div>
+        <p class="small">Pro forma third quarter revenue, as if Dura had been owned from January 1, 2025, was $45.1 million, compared with $52.8 million in the third quarter of 2025. Third quarter operating expenses include $3.2 million of acquisition costs. Cash was $10.8 million and revolver borrowings were $21.9 million at September 30, 2026.<sup class="fn"><a href="#fn-4">4</a></sup><sup class="fn sep"><a href="#fn-1">1</a></sup></p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="leadership" class="split sec-white" aria-labelledby="leadership-h">
+  <div class="mass night">
+    <div class="night-in">
+      <h3>Dura management's top priorities</h3>
+      <ol class="prio reveal">
+        <li>Quality and delivery for global customers</li>
+        <li>Longer terms on existing long-term contracts</li>
+        <li>New business to use existing capacity across 11 plants</li>
+      </ol>
+      <p class="night-src">Set out by Greg Corona, President and Chairman of Dura, with third quarter results<sup class="fn"><a href="#fn-1">1</a></sup></p>
+    </div>
+  </div>
+  <div class="half-in">
+    <p class="eyebrow">Leadership</p>
+    <h2 id="leadership-h">Dura's management team stays in place</h2>
+    <p class="reveal">Dura's management team is unchanged from its previous ownership.<sup class="fn"><a href="#fn-1">1</a></sup> It now reports to Gregory J. Corona of Lakewood, a related party that provides management services under a five-year agreement and is entitled to a 15% interest in Dura Control Systems Corp.<sup class="fn"><a href="#fn-4">4</a></sup></p>
+    <ul class="people reveal">
+      <li><span class="mono" aria-hidden="true">KH</span><div><h3>Kraig T. Higginson</h3><p>Chairman and Chief Executive Officer</p></div></li><li><img src="img/hans-vorstenbosch.png" alt="Hans Vorstenbosch" width="88" height="88" loading="lazy"><div><h3>Hans Vorstenbosch</h3><p>Chief Executive Officer, Dura Control Systems</p></div></li><li><img src="img/gregory-corona.png" alt="Gregory J. Corona" width="88" height="88" loading="lazy"><div><h3>Gregory J. Corona</h3><p>President and Chairman, Dura Control Systems; Managing Partner, Lakewood</p></div></li><li><span class="mono" aria-hidden="true">KF</span><div><h3>Karl Farnsworth</h3><p>Chief Financial Officer</p></div></li>
+    </ul>
+    <p class="small reveal">Independent directors: Howard Doss, Edward J. Kimball, MD, and Philip Balatsos.<sup class="fn"><a href="#fn-8" id="fr-8">8</a></sup> Karl Farnsworth was appointed on December 1, 2026.<sup class="fn"><a href="#fn-7" id="fr-7">7</a></sup></p>
+  </div>
+</section>
+
+<section id="sublingual" class="split flip sec-tint short" aria-labelledby="sub-h">
+  <figure class="mass photo"><img src="img/buzz-bomb.jpg" alt="A person holding a BUZZ BOMB caffeine stick pack to their mouth" width="750" height="750" loading="lazy"><figcaption class="cap">BUZZ BOMB caffeine stick packs. Company photo.</figcaption></figure>
+  <div class="half-in">
+    <p class="eyebrow">Also in the group</p>
+    <h2 id="sub-h">A sublingual delivery technology</h2>
+    <p class="reveal">The company also owns a patent-pending technology for delivering drugs and supplements under the tongue.<sup class="fn"><a href="#fn-1">1</a></sup> Its caffeine products first went on sale in the third quarter of 2025, and marketing of the BUZZ BOMB brand began in January 2026.<sup class="fn"><a href="#fn-6" id="fr-6">6</a></sup></p>
+    <p class="reveal">In pharmaceuticals, it completed a pharmacokinetic trial of sublingual aspirin in six healthy volunteers in July 2025, and received a written FDA response to its pre-IND request in November 2025.<sup class="fn"><a href="#fn-6">6</a></sup></p>
+  </div>
+</section>
+
+<section id="investors" class="split sec-white" aria-labelledby="investors-h">
+  <div class="mass field inv-field">
+    <div class="inv-in">
+      <h3>Go deeper</h3>
+      <div class="inv-ctas">
+        <a class="btn btn-ink" href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226039135/ex99-1.htm" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-line" href="https://ir.aspirelakewoodholdings.com/news-release/?storyId=6410505502245027&amp;utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=aspire-lakewood-ir-2026-12&amp;utm_content=investors" target="_blank" rel="noopener">Explore Quarterly Results</a>
+        <a class="btn btn-line" href="https://ir.aspirelakewoodholdings.com/investor-email-alerts/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=aspire-lakewood-ir-2026-12&amp;utm_content=alerts" target="_blank" rel="noopener">Get investor email alerts</a>
+        <a class="btn btn-line" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001847345&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings on EDGAR</a>
+      </div>
+      <address class="ir-contact">
+        <span class="ir-k">Investor contact: Hayden IR</span>
+        <span>James Carbonara</span><span><a href="mailto:james@haydenir.com">james@haydenir.com</a> <a href="tel:+16467557412">(646) 755-7412</a></span>
+        <span>Brett Maas</span><span><a href="mailto:brett@haydenir.com">brett@haydenir.com</a> <a href="tel:+16465367331">(646) 536-7331</a></span>
+      </address>
+    </div>
+  </div>
+  <div class="half-in">
+    <p class="eyebrow">Investor information</p>
+    <h2 id="investors-h">Follow the first year as one company</h2>
+    <p class="reveal">Common stock trades on Nasdaq under ASBP. The transfer agent is Colonial Stock Transfer.</p>
+    <h3 class="news-h">Recent news and filings</h3>
+    <ul class="news reveal">
+      <li><time datetime="2026-12-07">Dec 7, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226055685/0001493152-26-055685-index.htm" target="_blank" rel="noopener">Appointment of Karl Farnsworth as Chief Financial Officer reported</a></li><li><time datetime="2026-12-03">Dec 3, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226055289/0001493152-26-055289-index.htm" target="_blank" rel="noopener">Dura financial statements for 2025 and 2024 filed with signed auditor's report</a></li><li><time datetime="2026-11-25">Nov 25, 2026</time><a href="https://ir.aspirelakewoodholdings.com/news-release/?storyId=6410505502245027&amp;utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=aspire-lakewood-ir-2026-12&amp;utm_content=news" target="_blank" rel="noopener">Aspire-Lakewood Holdings Reports Third Quarter 2026 Results</a></li><li><time datetime="2026-09-08">Sep 8, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226041725/0001493152-26-041725-index.htm" target="_blank" rel="noopener">Corporate name changes to Aspire-Lakewood Holdings, Inc.</a></li><li><time datetime="2026-08-10">Aug 10, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226036777/0001493152-26-036777-index.htm" target="_blank" rel="noopener">Completion of the Dura acquisition announced</a></li>
+    </ul>
+    <p class="small reveal"><a class="tlink" href="https://ir.aspirelakewoodholdings.com/press-releases/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=aspire-lakewood-ir-2026-12&amp;utm_content=news" target="_blank" rel="noopener">All press releases</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+<div class="foot-top">
+  <img class="foot-logo" src="img/logo-white.png" alt="Aspire-Lakewood Holdings" width="369" height="49">
+  <p class="footer-links"><a href="https://ir.aspirelakewoodholdings.com/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=aspire-lakewood-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">Official investor relations</a><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001847345&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings on EDGAR</a><a href="https://ir.aspirelakewoodholdings.com/governance-documents/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=aspire-lakewood-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">Governance documents</a><a href="https://ir.aspirelakewoodholdings.com/contact-ir/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=aspire-lakewood-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">Contact IR</a></p>
+</div>
+<div class="sources-wrap">
+<p class="sources-h">Sources</p>
+<ol class="sources">
+  <li id="fn-1"><a href="https://ir.aspirelakewoodholdings.com/news-release/?storyId=6410505502245027&amp;utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=aspire-lakewood-ir-2026-12&amp;utm_content=sources" target="_blank" rel="noopener">&ldquo;Aspire-Lakewood Holdings Reports Third Quarter 2026 Results&rdquo;</a>, press release, Nov 25, 2026: business description, customers, patents, segment results, management comments</li>
+  <li id="fn-2"><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226055289/0001493152-26-055289-index.htm" target="_blank" rel="noopener">Form 8-K/A, Exhibit 99.1</a>, filed Dec 3, 2026: audited combined financial statements of Dura Driver Control Systems for the years ended December 31, 2025 and 2024</li>
+  <li id="fn-3"><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226039135/ex99-1.htm" target="_blank" rel="noopener">Investor presentation</a>, Aug 19, 2026 (Form 8-K, Exhibit 99.1): product families, powertrain content, technology, patents and footprint (slides 3 to 10)</li>
+  <li id="fn-4"><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226053855/0001493152-26-053855-index.htm" target="_blank" rel="noopener">Form 10-Q for the quarter ended September 30, 2026</a>, filed Nov 24, 2026: acquisition terms, consolidated and pro forma results, facilities, management services agreement</li>
+  <li id="fn-5"><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226047801/0001493152-26-047801-index.htm" target="_blank" rel="noopener">Form 8-K/A, Exhibit 99.2</a>, filed Oct 20, 2026: unaudited condensed combined statements of the business for the six months ended June 30, 2026 and 2025</li>
+  <li id="fn-6"><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226013682/0001493152-26-013682-index.htm" target="_blank" rel="noopener">Form 10-K for the year ended December 31, 2025</a>, filed Mar 30, 2026: sublingual technology, BUZZ BOMB launch, aspirin trial and FDA response</li>
+  <li id="fn-7"><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226055685/0001493152-26-055685-index.htm" target="_blank" rel="noopener">Form 8-K</a>, filed Dec 7, 2026: appointment of the Chief Financial Officer</li>
+  <li id="fn-8"><a href="https://www.sec.gov/Archives/edgar/data/1847345/000149315226054854/0001493152-26-054854-index.htm" target="_blank" rel="noopener">Definitive proxy statement</a>, filed Dec 1, 2026: directors and director independence</li>
+</ol>
+</div>
+    <p class="fls"><b>About this page:</b> This is an independent design concept and is not the official Aspire-Lakewood investor relations website. It is not affiliated with, endorsed by, or maintained by Aspire-Lakewood Holdings, Inc. Figures were assembled from public materials at a point in time and may be outdated; verify every figure against the company's official SEC filings. For official information, visit <a href="https://ir.aspirelakewoodholdings.com/">ir.aspirelakewoodholdings.com</a>.</p>
+    <p class="fls"><b>Forward-Looking Statements:</b> This website contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the integration of the driver control systems business and its separation from the seller's systems; the company's ability to retain customers, programs, management and engineers, including its reliance on a small number of large customers; vehicle production volumes, pricing and program awards; its liquidity, its revolving credit facility and covenants, and its ability to raise additional capital; continued listing on The Nasdaq Stock Market; remediation of material weaknesses in internal control over financial reporting; the provisional purchase price allocation; dilution from future financings; and the development, regulatory review and commercialization of its sublingual products. These statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to differ materially from those expressed or implied. We undertake no obligation to update any forward-looking statements except as required by law. See the company's SEC filings, including its most recent 10-K and 10-Q, for a full discussion of risk factors.</p>
+    <p class="market-note">Market data, where shown, is delayed at least 15 minutes and provided for this concept only. Real-time quotes and official figures are available through the company's investor relations site and SEC filings. This page shows no share quote. Figures are from the audited combined financial statements of the driver control systems business for 2025, the company's Form 10-Q for the quarter ended September 30, 2026, its August 2026 investor presentation and filings through December 7, 2026, the latest available when this page was built.</p>
+  </div>
+</footer>
+
+<script>
+/* mediaconsole motion: inlined by scaffold.mjs at the end of body, identical on every page; never edit it.
+   Sets html.js, runs the ONE reveal observer (fires the mc:reveal hook), scroll-spy, hamburger aria, and the
+   #hero-motif .paused toggle (off-screen, hidden tab, [data-motif-toggle]). Null-guarded: a failure reveals everything. */
+(function(){
+  var d=document,root=d.documentElement;
+  root.classList.add('js');
+  var reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var hasIO='IntersectionObserver' in window;
+  function fire(el,name,detail){
+    var ev;
+    try{ev=new CustomEvent(name,{bubbles:true,detail:detail})}
+    catch(x){ev=d.createEvent('CustomEvent');ev.initCustomEvent(name,true,false,detail)}
+    el.dispatchEvent(ev);
+  }
+  /* mc:reveal fires ONCE per .reveal element, bubbling, as .in lands; detail.reduced is true under reduced motion.
+     Components hook here (counters.js) instead of adding a second observer. */
+  function show(el){
+    if(el.classList.contains('in'))return;
+    el.classList.add('in');
+    fire(el,'mc:reveal',{reduced:reduce});
+  }
+  try{
+    var els=[].slice.call(d.querySelectorAll('.reveal'));
+    if(reduce||!hasIO){els.forEach(show)}
+    else{
+      var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);show(e.target)}})},{threshold:.12});
+      els.forEach(function(el){io.observe(el)});
+    }
+  }catch(err){root.classList.remove('js');[].forEach.call(d.querySelectorAll('.reveal'),function(el){el.classList.add('in')})}
+  try{
+    var burger=d.querySelector('.nav-burger'),links=d.getElementById('nav-links'),nav=d.querySelector('.site-nav');
+    if(burger&&links){
+      var setOpen=function(o){links.classList.toggle('open',o);burger.setAttribute('aria-expanded',o?'true':'false')};
+      burger.addEventListener('click',function(){setOpen(!links.classList.contains('open'))});
+      links.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))setOpen(false)});
+      d.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&links.classList.contains('open')){setOpen(false);burger.focus()}});
+    }
+    if(nav){var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>8)};window.addEventListener('scroll',onScroll,{passive:true});onScroll()}
+  }catch(err){}
+  try{
+    var na=[].slice.call(d.querySelectorAll('.nav-links a[href^="#"]:not(.btn)'));
+    if(na.length&&hasIO){
+      var so=new IntersectionObserver(function(en){en.forEach(function(e){
+        if(!e.isIntersecting)return;var id='#'+e.target.id;
+        na.forEach(function(a){var on=a.getAttribute('href')===id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+      })},{rootMargin:'-40% 0px -55% 0px'});
+      na.forEach(function(a){var t=d.getElementById(a.getAttribute('href').slice(1));if(t)so.observe(t)});
+    }
+  }catch(err){}
+  /* hero motif pause: toggles .paused on #hero-motif (off-screen, hidden tab, or the user's [data-motif-toggle]).
+     The class is the whole contract: substrate CSS pauses every CSS animation inside it; JS motifs watch it (wave.js). */
+  try{
+    var motif=d.getElementById('hero-motif');
+    if(motif&&!reduce){
+      var hero=d.getElementById('hero')||motif,hv=true,user=false,tg=[].slice.call(d.querySelectorAll('[data-motif-toggle]'));
+      var sm=function(){var p=user||!hv||d.hidden;motif.classList.toggle('paused',p)};
+      if(hasIO)new IntersectionObserver(function(en){en.forEach(function(e){hv=e.isIntersecting});sm()},{threshold:0}).observe(hero);
+      d.addEventListener('visibilitychange',sm);
+      tg.forEach(function(b){
+        b.setAttribute('aria-pressed','false');
+        b.addEventListener('click',function(){user=!user;tg.forEach(function(t){t.setAttribute('aria-pressed',user?'true':'false')});sm()});
+      });
+    }
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
